@@ -1,0 +1,23 @@
+CANDYSTAND BILLIARDS HD
+Unofficial fan remaster | Attribution and copyright
+
+I did not create the original game. This is an unofficial, non-commercial, fan-made HD modernization of Candystand Billiards, the 2002 Skyworks Interactive game originally hosted on Candystand.com. The original is no longer officially available there.
+
+This game comes from the Adobe Flash and Shockwave era. The preserved billiards code uses Director/Lingo. Credit goes to Candystood, an independent third-party preservation project, for republishing the playable classic and providing the browser version on which this remaster is based.
+
+Play the third-party preservation at https://candystood.com/billiards/
+Read its history at https://candystood.com/about/
+
+I own no copyright, trademark or licensing rights to the original game. All rights to the original game, its name, likeness, code, artwork, audio, brands and other intellectual property remain with their respective owners. This fan project has no official affiliation, sponsorship or endorsement.
+
+I share this work solely for nostalgia, education and preservation. I will promptly modify or remove it at the request of a rights holder.
+
+Rights holders can contact the maintainer through the repository at
+https://github.com/Raskol91/candystand-billiards-hd/issues
+
+The original game logic, movie data, base graphics, sounds, shared runtime
+and portions of the local browser code derive from the Candystood version.
+The HD edition adds high-resolution drawing, projected ball graphics,
+AI-assisted interface artwork, local controls, computer difficulty options,
+rerack safeguards and an offline build. It does not confer rights to any
+underlying material. See LICENSE for the scope of this distribution.
